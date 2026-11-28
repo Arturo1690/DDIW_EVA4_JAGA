@@ -1,0 +1,38 @@
+body {
+    position: relative;
+    background-color: #f4ecf7;
+    font-family: 'Verdana', sans-serif;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('FOTO.jpg');
+    background-repeat: repeat;
+    background-size: 300px 300px;
+    opacity: 0.18;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-2008 {
+    background: linear-gradient(135deg, #1d3557 0%, #3b5998 55%, #5e35b1 100%);
+}
+
+.game-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+.game-card img {
+    height: 230px;
+    object-fit: cover;
+}
